@@ -1,3 +1,7 @@
+-  <strong>Tianyi Li</strong>, Wenxuan Dong, Nan Wang, Donger Luo, Xinyun Zhang, Hao Geng, "EnMem: Experience as Intuitive Encoder Memory", <strong>arXiv preprint</strong>, 2026. [[Website]](https://true-litianyi.github.io/EnMem/) [[Code]](https://github.com/True-Litianyi/EnMem) [[Model]](https://huggingface.co/Tianyihaha12138/EnMem-VPE-435M)
+
+-  <strong>Tianyi Li</strong>, Wenxuan Dong, Donger Luo, Nan Wang, Yanpeng Chen, Jiaqi Liu, Xinyun Zhang, Hao Geng, "VPEvolve: A Self-Evolving Virtual Process Engineer for Computational Lithography", <strong>arXiv:2609.32473</strong>, 2026. [[arXiv]](https://arxiv.org/abs/2609.32473)
+
 -  Shenshuo Yao, Liuke Wang, Yuyang Chen, Yinuo Zhu, Zhen Wang, Jiajie Zhang, <strong>Tianyi Li</strong>, Yiwen Wu, Xinheng Li, Kai Ma, Nan Wang, Wenxuan Dong, Xinyun Zhang, Jingyi Yu, Hao Geng, "Ariadne’s Thread: A Multimodal Benchmark Weaving Point Solutions into Process Chains for AI-Driven Computational Lithography", IEEE/ACM International Conference on Computer-Aided Design <strong>(ICCAD)</strong>, San Jose, Nov. 08–12, 2026.
 
 
