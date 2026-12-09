@@ -1,4 +1,4 @@
--  <strong>Tianyi Li</strong>, Wenxuan Dong, Nan Wang, Donger Luo, Xinyun Zhang, Hao Geng, "EnMem: Experience as Intuitive Encoder Memory", <strong>arXiv preprint</strong>, 2026. [[Website]](https://true-litianyi.github.io/EnMem/) [[Code]](https://github.com/True-Litianyi/EnMem) [[Model]](https://huggingface.co/Tianyihaha12138/EnMem-VPE-435M)
+-  <strong>Tianyi Li</strong>, Wenxuan Dong, Nan Wang, Donger Luo, Xinyun Zhang, Hao Geng, "EnMem: Experience as Intuitive Encoder Memory", <strong>arXiv:2612.13219</strong>, 2026. [[arXiv]](https://arxiv.org/abs/2612.13219) [[Website]](https://true-litianyi.github.io/EnMem/) [[Code]](https://github.com/True-Litianyi/EnMem) [[Model]](https://huggingface.co/Tianyihaha12138/EnMem-VPE-435M)
 
 -  <strong>Tianyi Li</strong>, Wenxuan Dong, Donger Luo, Nan Wang, Yanpeng Chen, Jiaqi Liu, Xinyun Zhang, Hao Geng, "VPEvolve: A Self-Evolving Virtual Process Engineer for Computational Lithography", <strong>arXiv:2609.32473</strong>, 2026. [[arXiv]](https://arxiv.org/abs/2609.32473)
 
