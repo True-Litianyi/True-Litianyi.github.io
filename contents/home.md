@@ -1,4 +1,4 @@
-I am currently pursuing an Eng.D degree in Electronic Engineering, supervised by [Prof. Hao Geng](https://true-genghao.github.io/genghao/) at [ShanghaiTech University](https://www.shanghaitech.edu.cn) and [Zhangjiang National Laboratory](https://zjlab.ac.cn). My research interests lie in **AI Agents** (parametric & encoder memory, continual learning, tool gating) and **AI for EDA / Computational Lithography** (mask optimization, lithography modeling, and closed-loop process engineering).
+I am currently pursuing an Eng.D degree in Electronic Engineering, supervised by [Prof. Hao Geng](https://true-genghao.github.io/genghao/) at [ShanghaiTech University](https://www.shanghaitech.edu.cn) and [Zhangjiang National Laboratory](https://zjlab.ac.cn). My research interests lie in **AI Agents** and **AI for EDA / Computational Lithography**.
 
 
 #### Email
